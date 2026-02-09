@@ -1,0 +1,129 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>JoJo Ürün İletişim Formu</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #ff00cc, #333399);
+      font-family: Impact, Arial Black, sans-serif;
+      color: #fff;
+    }
+
+    .jojo-shop-form {
+      background: rgba(0,0,0,0.8);
+      border: 4px solid #ffd700;
+      border-radius: 18px;
+      padding: 32px;
+      width: 380px;
+      box-shadow: 0 0 30px rgba(255, 215, 0, 0.7);
+    }
+
+    .jojo-shop-form h1 {
+      text-align: center;
+      margin-bottom: 8px;
+      letter-spacing: 2px;
+    }
+
+    .jojo-shop-form h1 span {
+      color: #ffd700;
+    }
+
+    .jojo-shop-form p {
+      text-align: center;
+      font-size: 13px;
+      opacity: 0.85;
+      margin-bottom: 22px;
+    }
+
+    label {
+      font-size: 13px;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 16px;
+      border-radius: 8px;
+      border: 2px solid #ffd700;
+      background: #111;
+      color: #fff;
+      font-family: inherit;
+    }
+
+    textarea {
+      resize: none;
+      height: 90px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #ffd700;
+      color: #000;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      letter-spacing: 2px;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px #ffd700;
+    }
+
+    .footer-text {
+      text-align: center;
+      margin-top: 14px;
+      font-size: 12px;
+      font-style: italic;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+  <form class="jojo-shop-form">
+    <h1>JOJO <span>SHOP</span></h1>
+    <p>Stand’ine yakışacak ürünü sor ✨</p>
+
+    <label>AD SOYAD (STAND KULLANICISI)</label>
+    <input type="text" placeholder="Giorno Giovanna">
+
+    <label>E-POSTA</label>
+    <input type="email" placeholder="goldexperience@mail.com">
+
+    <label>ÜRÜN TÜRÜ</label>
+    <select>
+      <option>Figür</option>
+      <option>Tişört</option>
+      <option>Poster</option>
+      <option>Aksesuar</option>
+      <option>Diğer</option>
+    </select>
+
+    <label>İLGİLENDİĞİN JOJO PART / KARAKTER</label>
+    <input type="text" placeholder="Part 5 - Bucciarati">
+
+    <label>MESAJ / ÜRÜN TALEBİ</label>
+    <textarea placeholder="Bu ürün stokta mı? Fiyatı ve beden seçenekleri nedir?"></textarea>
+
+    <button type="submit">MUDA MUDA MUDA!</button>
+
+    <div class="footer-text">
+      「Bu alışveriş kader tarafından belirlendi」
+    </div>
+  </form>
+
+</body>
+</html>
